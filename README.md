@@ -6,6 +6,6 @@ The project includes fluorescence spectroscopy, integrating-sphere UV–Vis meas
 
 External software dependencies:
 MCmatlab (https://github.com/ankrh/MCmatlab) 
-Inverse Adding-Doubling (IAD) (https://github.com/scottprahl/iad) 
+& Inverse Adding-Doubling (IAD) (https://github.com/scottprahl/iad) 
 
 The Monte Carlo simulations use assumed values of n = 1.54, g = 0.8, and an effective fluorescence yield of 1%. These parameters were not independently measured for the specimens.
