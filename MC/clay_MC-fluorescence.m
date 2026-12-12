@@ -20,7 +20,7 @@ lateral_width_cm = 2.40;  % 24 mm simulation width
 
 % Use corresponding IAD-derived optical property CSV for each condition
 scriptFolder = fileparts(mfilename('fullpath'));
-spectralFile = fullfile(scriptFolder, 'IAD_MCmatlab_spectra', 'clay_3mm_60min_IAD_model_ready.csv');
+spectralFile = fullfile(scriptFolder, 'MC_file-inputs', 'clay_3mm_60min_IAD_model_ready.csv');
 
 %% Input checks
 assert(thickness_mm>0 && n_clay>=1 && scattering_g>=-1 && scattering_g<1);
