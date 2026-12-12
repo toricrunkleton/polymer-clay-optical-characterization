@@ -9,3 +9,9 @@ MCmatlab (https://github.com/ankrh/MCmatlab)
 & Inverse Adding-Doubling (IAD) (https://github.com/scottprahl/iad) 
 
 The Monte Carlo simulations use assumed values of n = 1.54, g = 0.8, and an effective fluorescence yield of 1%. These parameters were not independently measured for the specimens.
+
+data/ — Processed experimental fluorescence, UV–Vis, and IAD-derived optical-property data.
+
+IAD/ — Input files used for inverse adding-doubling analysis.
+
+MC/ — MATLAB fluorescence transport simulation script and corresponding wavelength-dependent optical-property inputs.
